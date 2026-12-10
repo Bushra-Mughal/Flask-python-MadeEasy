@@ -1,27 +1,51 @@
-# Flask 🚀- made-easy
-Learn or refresh your Flask (web-framework) knowledge! using simple Python 
-<h2>Topics covered (Basic - Advance):</h2>
-💠Intro to Flask <br>
-💠What is a web framework? <br>
-💠Flask routes and endpoint functions <br>
-💠HTML Templates using flask render_template() <br>
-💠Dynamic website using Jinja2 <br>
-💠GET & POST user-input with HTML forms <br>
-💠What is API , REST-API and JSON + importance <br>
-💠A helpful word doc + code-file directory + step-by-step project guide(module wise) and more !<br>
-  
-<h2>Intro to course:</h2>
-Hey there!<br>
-Welcome to my <i>Flask-made easy</i> repo! <br>I prepared this repository specially for those who want to learn or refresh<b>AI web development</b> using Flask Python. With the help of <b>ChatGPT</b> (acc. to whom) <i><b>"This step-by-step approach is better than one in Cousera.com!"</b></i>.This course will help individual for his/her future:<br>
-  Internships , Freelancing , Online tutoring <b>Flask-python</b>.
+# Flask 🚀 - Made Easy
 
-<h2>Time-duration:</h2>
-One can master Flask in:  <b>6 days | 2 hr/day </b>
-<h2>Prerequisites:</h2>
-In order to start this course, you need to know:<br>
-◾<b>Basic python-language</b> <br>
-◾<b>What is a URL, web-browser and website</b> <br>
-And you are good to go!  <br>
-<b>Do check the helpful word-doc provided.</b> <br>
-<i>If you still find unknown-terms then its recommended to use <b>AI tools.</b></i>
+Learn or refresh your Flask web framework knowledge using simple Python.
+<img width="1127" height="615" alt="image" src="https://github.com/user-attachments/assets/a50f15bb-a699-4452-ac1b-72f1eb105849" />
 
+## Topics Covered (Basic – Advanced)
+
+💠 **Intro to Flask**  
+💠 **What is a web framework?**  
+💠 **Flask routes and endpoint functions**  
+💠 **HTML Templates using Flask `render_template()`**  
+💠 **Dynamic websites using Jinja2**  
+💠 **GET & POST user input with HTML forms**  
+💠 **What is an API, REST API, and JSON + their importance**  
+💠 **A helpful Word doc + code-file directory + module-wise step-by-step project guide, and more**  
+
+## Intro to Course
+
+Welcome to my **Flask Made Easy** repository! I prepared this repository for anyone who wants to learn or refresh **AI web development** using Python and Flask. Structured step-by-step with the help of **ChatGPT**, this course is designed to build practical skills useful for:
+
+- **Internships**
+- **Freelancing**
+- **Online tutoring in Python & Flask**
+
+## Time Duration
+
+- **6 days** (`2 hours/day`)
+
+## Prerequisites
+
+To get started with this course, you only need to know:
+
+◾ **Basic Python language**  
+◾ **What a URL, web browser, and website are**  
+
+> **Note:** Check the included **Word document** alongside the code files. If you encounter unfamiliar terms, using **AI tools** to explore them is recommended.
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Bushra-Mughal/Flask-python--MadeEasy.git](https://github.com/Bushra-Mughal/Flask-python--MadeEasy.git)
+   cd Flask-python--MadeEasy
+   ```
+2. Install Flask:
+   ```bash
+   pip install flask
+   ```
+3. Open the module folders and run any script:
+   ```bash
+   python app.py
